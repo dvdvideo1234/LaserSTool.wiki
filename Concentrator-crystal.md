@@ -1,7 +1,11 @@
 ### Description
-This scripted entity is designed to sum a bunch of laser beam parameters. Every time a beam hits, its source will be added to the crystal sources for the output superposition beam to be calculated.
+This scripted entity is designed to sum a bunch of laser beam parameters. Every time a beam hits, its source will be added to the crystal sources for the output superposition beam to be calculated. You can easily create crystal loops that will stay sustained until something blocks the beam path or a given refraction material absorbs some of the power when passing trough it.
 
-[!][crystal](https://raw.githubusercontent.com/dvdvideo1234/LaserSTool/main/data/laseremitter/tools/pictures/crystal.jpg)
+![crystal](https://raw.githubusercontent.com/dvdvideo1234/LaserSTool/main/data/laseremitter/tools/pictures/crystal.jpg)
 
-### Calculating beam parameters
-The beam behavior and visuals ( texture, sounds, color, flags etc. ) will be taken from the entity that is considered as dominant producing the most powerful beam that hits the crystal. The beam power is calculated using the formula `p = 3 * w + d`, where `p` is the power being considered, `w` is current beam width and `d` is the damage. You can easily create crystal loops that will stay sustained until something blocks the beam path or a given refraction material absorbs some of the power when passing trough it.
+### Choosing a dominant
+The beam power is calculated using the formula `p = 5 * w + d`, where `p` is the power being considered, `w` is current beam width and `d` is the damage. The entity loops trough its sources for the source entity that produces the most powerful laser beam and uses it as dominant.
+
+### Calculating output beam
+The output beam behavior and visuals ( texture, sounds, color, flags etc. ) will be taken from the entity that is considered as dominant producing the most powerful beam that hits the crystal. With, force, damage and the remaining length however are being summed across all non-looped sources.
+

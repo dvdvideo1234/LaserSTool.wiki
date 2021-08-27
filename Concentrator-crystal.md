@@ -4,7 +4,7 @@ This scripted entity is designed to sum a bunch of laser beam parameters. Every 
 ![crystal](https://raw.githubusercontent.com/dvdvideo1234/LaserSTool/main/data/laseremitter/tools/pictures/crystal.jpg)
 
 ### Turning the entity ON / OFF
-The entity will be turned on whenever at least one source is present and all the sources combined power is greater than zero.
+The entity will be turned on whenever at least one source is present and all the sources combined power is greater than zero. This cannot be turned on using [wiremod](https://www.wiremod.com/).
 
 ### Choosing a dominant
 The beam power is calculated using the formula `p = 5 * w + d`, where `p` is the power being considered, `w` is current beam width and `d` is the damage. The entity loops trough its sources for the source entity that produces the most powerful laser beam and uses it as dominant.
@@ -12,3 +12,5 @@ The beam power is calculated using the formula `p = 5 * w + d`, where `p` is the
 ### Calculating output beam
 The output beam behavior and visuals ( texture, sounds, color, flags etc. ) will be taken from the entity that is considered as dominant producing the most powerful beam that hits the crystal. With, force, damage and the remaining length however are being summed across all non-looped sources.
 
+### Wire behavior
+This entity has only outputs, which means that you can only read its internal state and used it to control something else.

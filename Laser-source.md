@@ -11,4 +11,4 @@ The entity will be turned on whenever the active numpad key is pressed or the wi
 The output beam behavior and visuals ( texture, sounds, color, flags etc. ) will be taken from the entity internals that are being edited by the user's request. Custom beam origin and direction require the user to update the laser beam source.
 
 ### Wire behavior
-This entity has inputs and outputs, which means that you can either read or write them. When a wire input is connected it will be taken with priority to the numpad input and utilize the wire proided value.
+This entity has inputs and outputs, which means that you can either read or write them. When a wire input is connected it will be taken with priority to the numpad input and utilize the wire provided value.

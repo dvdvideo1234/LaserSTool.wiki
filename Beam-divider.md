@@ -10,4 +10,4 @@ The entity will be turned on whenever the input beam hit normal vector is in syn
 The output beam behavior and visuals ( texture, sounds, color, flags etc. ) will be taken from the beam source entity from the current hit report. The divider can process recursively many beams at the same time.
 
 ### Wire behavior
-This entity has only outputs, which means that you can only read them.
+This entity has only one input that is the normal local vector and two outputs.

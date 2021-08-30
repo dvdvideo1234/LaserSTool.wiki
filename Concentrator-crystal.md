@@ -1,7 +1,7 @@
 ### Description
 This scripted entity is designed to sum a bunch of laser beam parameters. Every time a beam hits, its source will be added to the crystal sources for the output superposition beam to be calculated. You can easily create crystal loops that will stay sustained until something blocks the beam path or a given refraction material absorbs some of the power when passing trough it. 
 
-![crystal](https://raw.githubusercontent.com/dvdvideo1234/LaserSTool/main/data/laseremitter/tools/pictures/crystal.jpg)
+![crystal](https://raw.githubusercontent.com/dvdvideo1234/LaserSTool/main/data/laseremitter/tools/pictures/sents/crystal.jpg)
 
 ### Turning the entity ON / OFF
 The entity will be turned on whenever at least one source is present and all the sources combined power is greater than zero. This cannot be turned on using [wiremod](https://www.wiremod.com/).

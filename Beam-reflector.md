@@ -7,7 +7,7 @@ This entity is designed to reflect a laser beam. Reflection and refraction are t
 This entity does not have such property. It is just a physics prop having with a reflective material on top.
 
 ### Calculating output beam
-The output beam direction will be changed when the reflective or refractive material is hit. The visuals ( texture, sounds, color, flags etc. ) will be taken from the beam source entity from the current hit report. The divider can process recursively many beams at the same time. 
+The output beam direction will be changed when the reflective or refractive material is hit. The visuals ( texture, sounds, color, flags etc. ) will be taken from the beam source entity of the current hit report. The reflector can process many beams at the same time.
 
 ### Wire behavior
 This entity has no wire ports.

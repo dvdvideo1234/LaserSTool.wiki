@@ -4,7 +4,7 @@ This scripted entity is designed to output a laser beam. Every time a beam hits,
 ![laser](https://raw.githubusercontent.com/dvdvideo1234/LaserSTool/main/data/laseremitter/tools/pictures/sents/emitter.jpg)
 
 ### Turning the entity ON / OFF
-The entity will be turned on whenever the active numpad key is pressed or the wire input is connected and and enabled.
+The entity will be turned on whenever the active numpad key is pressed or the wire input is connected and enabled.
 
 
 ### Calculating output beam

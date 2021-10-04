@@ -1,7 +1,7 @@
 ### Description
 This scripted entity is designed to output a laser beam. Every time a beam hits, the target will receive some damage and the given effects will be drawn. The beam can be reflected and refracted according to the hit texture. It can also use original entity material. 
 
-![laser](https://raw.githubusercontent.com/dvdvideo1234/LaserSTool/main/data/laseremitter/tools/pictures/sents/laser.jpg)
+![laser](https://raw.githubusercontent.com/dvdvideo1234/LaserSTool/main/data/laseremitter/tools/pictures/sents/emitter.jpg)
 
 ### Turning the entity ON / OFF
 The entity will be turned on whenever the active numpad key is pressed or the wire input is connected and and enabled.

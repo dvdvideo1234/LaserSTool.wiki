@@ -6,11 +6,8 @@ This scripted entity is designed to split a laser beam to N smaller and weaker b
 ### Turning the entity ON / OFF
 The entity will be turned on whenever at least one source is present and its power is greater than zero. This cannot be turned on using [wiremod](https://www.wiremod.com/).
 
-### Choosing a dominant
-This entity does not use the conception of dominant and will split all source beams that hit it.
-
 ### Calculating output beam
-The output beam behavior and visuals ( texture, sounds, color, flags etc. ) will be taken from the entity laser beam being an actual laser source. With, force, damage and the remaining length however are being divided to the output beams count.
+The output beam behavior and visuals ( texture, sounds, color, flags etc. ) will be taken from the entity laser beam being an actual laser source. With, force, damage and the remaining length however are being divided to the output beams count. The splitter multi can process recursively many beams at the same time.
 
 ### Wire behavior
 This entity has only one input and this is the surface normal vector defining the surface the sources must check.

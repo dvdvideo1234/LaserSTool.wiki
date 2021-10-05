@@ -10,4 +10,4 @@ The entity will be turned on whenever the input beam hits it. If there is no bea
 The output beam behavior and visuals ( texture, sounds, color, flags etc. ) will be taken from the beam source entity from the current hit report. The divider can process recursively many beams at the same time.
 
 ### Wire behavior
-This entity has only one input that is the normal local surface vector and two outputs.
+This entity has only one input that is the normal local surface vector and some outputs for information.

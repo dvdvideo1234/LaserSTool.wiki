@@ -13,4 +13,4 @@ The beam power is calculated using the formula `p = 5 * w + d`, where `p` is the
 When internals are set to zero or an empty string, filtering is not enabled, otherwise a hit will be detected if the beam data meets the sensor filter requirements. This can include direction, origin, damage, force, width, length and much more.
 
 ### Wire behavior
-This entity has only outputs, which means that you can only read its internal state and used it to control something else.
+This entity has origin  and direction as inputs overriding internals. You can wire the outputs to extract beam information or control something else.

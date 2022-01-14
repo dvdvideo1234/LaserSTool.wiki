@@ -1,6 +1,6 @@
 ### Documentation updates
 
-[Do **not** edit this documentation manually. This page is automatically generated!][ref_autogen_page]
+[Do **NOT** edit this documentation manually. This page is automatically generated!][ref_autogen_page]
 
 ### What does this extension do?
 

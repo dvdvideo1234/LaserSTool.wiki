@@ -79,8 +79,8 @@ Beware of the E2 [performance][ref_perfe2] though. You can create feebback loops
 |![image][ref-e]:`laserGetStartSound`()|![image][ref-s]|Returns the [`laser`][ref-4-laser] source start sound|
 |![image][ref-e]:`laserGetStopSound`()|![image][ref-s]|Returns the [`laser`][ref-4-laser] source stop sound|
 
-| Other helper functions  | Out | Description |
-|:------------------------|:---:|:------------|
+|      Other helper functions       | Out | Description |
+|:----------------------------------|:---:|:------------|
 |`laserGetBeamIsPower`(![image][ref-n],![image][ref-n])|![image][ref-n]|Returns the flag indicating the power enabled threshold|
 |`laserGetBeamPower`(![image][ref-n],![image][ref-n])|![image][ref-n]|Returns the calcuated power by external width and damage|
 |`laserGetReflectDataKey`(![image][ref-s])|![image][ref-s]|Returns the [`reflect`][ref-12-reflect] loop key database entry|

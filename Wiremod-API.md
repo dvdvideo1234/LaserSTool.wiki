@@ -1,3 +1,7 @@
+### Editing anc changes
+
+[Do not edit this documentation manually. This page is automatically generated!][ref_autogen_page]
+
 ### What does this extension do?
 
 The [wiremod][ref_wiremod] [Lua][ref_lua] extension [`Laser`][ref_addon] is designed to be used with [`Wire Expression2`][ref_exp2]
@@ -116,6 +120,7 @@ Beware of the E2 [performance][ref_perfe2] though. You can create feebback loops
 [ref_perfe2]: https://github.com/wiremod/wire/wiki/Expression-2#performance
 [ref_addon]: https://en.wikipedia.org/wiki/Laser
 [ref_wiremod]: https://wiremod.com/
+[ref_autogen_page]: https://github.com/dvdvideo1234/ZeroBraineProjects/blob/master/ExtractWireWiki/wiki.lua
 [ref-1-last trace]: https://wiki.facepunch.com/gmod/Structures/TraceResult
 [ref-2-hit group enums]: https://wiki.facepunch.com/gmod/Enums/HITGROUP
 [ref-3-refract]: https://en.wikipedia.org/wiki/Refraction

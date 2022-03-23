@@ -91,8 +91,8 @@ The data type is standard for E2 and can be [located here][ref_data_type].
 |`laserGetRefractDataIndex`(![image][ref-s])|![image][ref-n]|Returns the [`refract`][ref-3-refract] index database entry|
 |`laserGetRefractDataKey`(![image][ref-s])|![image][ref-s]|Returns the [`refract`][ref-3-refract] loop key database entry|
 |`laserGetRefractDataRatio`(![image][ref-s])|![image][ref-n]|Returns the [`refract`][ref-3-refract] ratio database entry|
-|`laserGetRefractIsIdx`()|![image][ref-n]|Returns a flag indicating the same [`refraction`][ref-13-refraction] indices arguments are present|
-|`laserGetRefractIsOut`()|![image][ref-n]|Returns a flag indicating the [`beam`][ref-5-beam] exits the [`medium`][ref-9-medium] after being refracted|
+|`laserGetRefractIsNext`()|![image][ref-n]|Returns a flag indicating the [`beam`][ref-5-beam] exits the [`medium`][ref-9-medium] after being refracted|
+|`laserGetRefractIsSame`()|![image][ref-n]|Returns a flag indicating the same [`refraction`][ref-13-refraction] indices arguments are present|
 
 [ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-a.png
 [ref-b]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-b.png

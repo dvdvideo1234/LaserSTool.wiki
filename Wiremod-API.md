@@ -122,7 +122,7 @@ The data type is standard for E2 and can be [located here][ref_data_type].
 [ref_perfe2]: https://github.com/wiremod/wire/wiki/Expression-2#performance
 [ref_addon]: https://en.wikipedia.org/wiki/Laser
 [ref_wiremod]: https://wiremod.com/
-[ref_data_type]: https://github.com/dvdvideo1234/ControlSystemsE2/wiki/Data-types
+[ref_data_type]: https://github.com/wiremod/wire/wiki/Expression-2#Datatypes
 [ref_autogen_page]: https://github.com/dvdvideo1234/ZeroBraineProjects/blob/master/ExtractWireWiki/api/laserbeam.lua
 [ref-1-last trace]: https://wiki.facepunch.com/gmod/Structures/TraceResult
 [ref-2-hit group enums]: https://wiki.facepunch.com/gmod/Enums/HITGROUP

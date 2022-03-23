@@ -35,7 +35,7 @@ Beware of the E2 [performance][ref_perfe2] though. You can create feedback loops
 |       Beam trace parameters       | Out | Description |
 |:----------------------------------|:---:|:------------|
 |![image][ref-e]:`laserGetTraceAllSolid`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] all solid flag|
-|![image][ref-e]:`laserGetTraceContents`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] hit [`surface contents enums`][ref-14-surface contents enums]|
+|![image][ref-e]:`laserGetTraceContents`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] hit [`surface contents enums`][ref-15-surface contents enums]|
 |![image][ref-e]:`laserGetTraceDispFlags`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] hit [`surface displacement flag enums`][ref-10-surface displacement flag enums]|
 |![image][ref-e]:`laserGetTraceEntity`(![image][ref-n])|![image][ref-e]|Returns the [`last trace`][ref-1-last trace] [`entity`][ref-11-entity]|
 |![image][ref-e]:`laserGetTraceFraction`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] used hit fraction `[0-1]`|
@@ -51,11 +51,11 @@ Beware of the E2 [performance][ref_perfe2] though. You can create feedback loops
 |![image][ref-e]:`laserGetTraceHitSky`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] hit sky flag|
 |![image][ref-e]:`laserGetTraceHitTexture`(![image][ref-n])|![image][ref-s]|Returns the [`last trace`][ref-1-last trace] hit texture|
 |![image][ref-e]:`laserGetTraceHitWorld`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] hit world flag|
-|![image][ref-e]:`laserGetTraceMatType`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] [`material type enums`][ref-17-material type enums]|
+|![image][ref-e]:`laserGetTraceMatType`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] [`material type enums`][ref-18-material type enums]|
 |![image][ref-e]:`laserGetTraceNormal`(![image][ref-n])|![image][ref-v]|Returns the [`last trace`][ref-1-last trace] [`normal`][ref-8-normal] [`vector`][ref-6-vector]|
 |![image][ref-e]:`laserGetTraceStartPos`(![image][ref-n])|![image][ref-v]|Returns the [`last trace`][ref-1-last trace] start position|
 |![image][ref-e]:`laserGetTraceStartSolid`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] start solid flag|
-|![image][ref-e]:`laserGetTraceSurfaceFlags`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] hit [`surface flags enums`][ref-15-surface flags enums]|
+|![image][ref-e]:`laserGetTraceSurfaceFlags`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] hit [`surface flags enums`][ref-16-surface flags enums]|
 |![image][ref-e]:`laserGetTraceSurfacePropsID`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] hit surface property `ID`|
 |![image][ref-e]:`laserGetTraceSurfacePropsName`(![image][ref-n])|![image][ref-s]|Returns the [`last trace`][ref-1-last trace] hit surface property name|
 
@@ -67,15 +67,15 @@ Beware of the E2 [performance][ref_perfe2] though. You can create feedback loops
 |![image][ref-e]:`laserGetBeamMaterial`()|![image][ref-s]|Returns the [`laser`][ref-4-laser] source [`beam`][ref-5-beam] material|
 |![image][ref-e]:`laserGetBeamPower`()|![image][ref-n]|Returns the [`laser`][ref-4-laser] source [`beam`][ref-5-beam] power|
 |![image][ref-e]:`laserGetBeamWidth`()|![image][ref-n]|Returns the [`laser`][ref-4-laser] source [`beam`][ref-5-beam] width|
-|![image][ref-e]:`laserGetDissolveType`()|![image][ref-s]|Returns the [`laser`][ref-4-laser] source [`dissolve`][ref-13-dissolve] type name|
-|![image][ref-e]:`laserGetDissolveTypeID`()|![image][ref-n]|Returns the [`laser`][ref-4-laser] source [`dissolve`][ref-13-dissolve] type `ID`|
+|![image][ref-e]:`laserGetDissolveType`()|![image][ref-s]|Returns the [`laser`][ref-4-laser] source [`dissolve`][ref-14-dissolve] type name|
+|![image][ref-e]:`laserGetDissolveTypeID`()|![image][ref-n]|Returns the [`laser`][ref-4-laser] source [`dissolve`][ref-14-dissolve] type `ID`|
 |![image][ref-e]:`laserGetEndingEffect`()|![image][ref-n]|Returns the [`laser`][ref-4-laser] source ending effect flag|
 |![image][ref-e]:`laserGetForceCenter`()|![image][ref-n]|Returns the [`laser`][ref-4-laser] source force in center flag|
 |![image][ref-e]:`laserGetKillSound`()|![image][ref-s]|Returns the [`laser`][ref-4-laser] source kill sound|
 |![image][ref-e]:`laserGetNonOverMater`()|![image][ref-n]|Returns the [`laser`][ref-4-laser] source base [`entity`][ref-11-entity] material flag|
 |![image][ref-e]:`laserGetPlayer`()|![image][ref-e]|Returns the [`laser`][ref-4-laser] unit player getting the kill credit|
-|![image][ref-e]:`laserGetReflectRatio`()|![image][ref-n]|Returns the [`laser`][ref-4-laser] source [`reflection`][ref-16-reflection] ratio flag|
-|![image][ref-e]:`laserGetRefractRatio`()|![image][ref-n]|Returns the [`laser`][ref-4-laser] source [`refraction`][ref-18-refraction] ratio flag|
+|![image][ref-e]:`laserGetReflectRatio`()|![image][ref-n]|Returns the [`laser`][ref-4-laser] source [`reflection`][ref-17-reflection] ratio flag|
+|![image][ref-e]:`laserGetRefractRatio`()|![image][ref-n]|Returns the [`laser`][ref-4-laser] source [`refraction`][ref-13-refraction] ratio flag|
 |![image][ref-e]:`laserGetStartSound`()|![image][ref-s]|Returns the [`laser`][ref-4-laser] source start sound|
 |![image][ref-e]:`laserGetStopSound`()|![image][ref-s]|Returns the [`laser`][ref-4-laser] source stop sound|
 
@@ -90,7 +90,8 @@ Beware of the E2 [performance][ref_perfe2] though. You can create feedback loops
 |`laserGetRefractDataIndex`(![image][ref-s])|![image][ref-n]|Returns the [`refract`][ref-3-refract] index database entry|
 |`laserGetRefractDataKey`(![image][ref-s])|![image][ref-s]|Returns the [`refract`][ref-3-refract] loop key database entry|
 |`laserGetRefractDataRatio`(![image][ref-s])|![image][ref-n]|Returns the [`refract`][ref-3-refract] ratio database entry|
-|`laserGetRefractIsOut`()|![image][ref-n]|Returns a flag indicating the [`beam`][ref-5-beam] exiting the [`medium`][ref-9-medium] after refracting|
+|`laserGetRefractIsIdx`()|![image][ref-n]|Returns a flag indicating the same [`refraction`][ref-13-refraction] indices arguments are present|
+|`laserGetRefractIsOut`()|![image][ref-n]|Returns a flag indicating the [`beam`][ref-5-beam] exits the [`medium`][ref-9-medium] after being refracted|
 
 [ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-a.png
 [ref-b]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-b.png
@@ -133,9 +134,9 @@ Beware of the E2 [performance][ref_perfe2] though. You can create feedback loops
 [ref-10-surface displacement flag enums]: https://wiki.facepunch.com/gmod/Enums/DISPSURF
 [ref-11-entity]: https://wiki.facepunch.com/gmod/Entity
 [ref-12-reflect]: https://en.wikipedia.org/wiki/Reflection_(physics)
-[ref-13-dissolve]: https://developer.valvesoftware.com/wiki/Env_entity_dissolver
-[ref-14-surface contents enums]: https://wiki.facepunch.com/gmod/Enums/CONTENTS
-[ref-15-surface flags enums]: https://wiki.facepunch.com/gmod/Enums/SURF
-[ref-16-reflection]: https://en.wikipedia.org/wiki/Reflection_(physics)
-[ref-17-material type enums]: https://wiki.facepunch.com/gmod/Enums/MAT
-[ref-18-refraction]: https://en.wikipedia.org/wiki/Refraction
+[ref-13-refraction]: https://en.wikipedia.org/wiki/Refraction
+[ref-14-dissolve]: https://developer.valvesoftware.com/wiki/Env_entity_dissolver
+[ref-15-surface contents enums]: https://wiki.facepunch.com/gmod/Enums/CONTENTS
+[ref-16-surface flags enums]: https://wiki.facepunch.com/gmod/Enums/SURF
+[ref-17-reflection]: https://en.wikipedia.org/wiki/Reflection_(physics)
+[ref-18-material type enums]: https://wiki.facepunch.com/gmod/Enums/MAT

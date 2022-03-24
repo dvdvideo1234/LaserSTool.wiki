@@ -47,13 +47,13 @@ The data type is standard for E2 and can be [located here][ref_data_type].
 |![image][ref-e]:`laserGetTraceHitNoDraw`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] hit no-draw brush|
 |![image][ref-e]:`laserGetTraceHitNonWorld`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] hit non-world flag|
 |![image][ref-e]:`laserGetTraceHitNormal`(![image][ref-n])|![image][ref-v]|Returns the [`last trace`][ref-1-last trace] hit [`normal`][ref-8-normal] [`vector`][ref-6-vector]|
-|![image][ref-e]:`laserGetTraceHitPhysicsBone`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] hit physics bone `ID`|
 |![image][ref-e]:`laserGetTraceHitPos`(![image][ref-n])|![image][ref-v]|Returns the [`last trace`][ref-1-last trace] hit position [`vector`][ref-6-vector]|
 |![image][ref-e]:`laserGetTraceHitSky`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] hit sky flag|
 |![image][ref-e]:`laserGetTraceHitTexture`(![image][ref-n])|![image][ref-s]|Returns the [`last trace`][ref-1-last trace] hit texture|
 |![image][ref-e]:`laserGetTraceHitWorld`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] hit world flag|
 |![image][ref-e]:`laserGetTraceMatType`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] [`material type enums`][ref-18-material type enums]|
 |![image][ref-e]:`laserGetTraceNormal`(![image][ref-n])|![image][ref-v]|Returns the [`last trace`][ref-1-last trace] [`normal`][ref-8-normal] [`vector`][ref-6-vector]|
+|![image][ref-e]:`laserGetTracePhysicsBone`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] hit physics bone `ID`|
 |![image][ref-e]:`laserGetTraceStartPos`(![image][ref-n])|![image][ref-v]|Returns the [`last trace`][ref-1-last trace] start position|
 |![image][ref-e]:`laserGetTraceStartSolid`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] start solid flag|
 |![image][ref-e]:`laserGetTraceSurfaceFlags`(![image][ref-n])|![image][ref-n]|Returns the [`last trace`][ref-1-last trace] hit [`surface flags enums`][ref-16-surface flags enums]|

@@ -93,6 +93,7 @@ The data type is standard for E2 and can be [located here][ref_data_type].
 |`laserGetReflectBeam`(![image][ref-v],![image][ref-v])|![image][ref-v]|Returns the reflected [`vector`][ref-6-vector] by external [`incident`][ref-7-incident] and [`normal`][ref-8-normal]|
 |`laserGetReflectDataKey`(![image][ref-s])|![image][ref-s]|Returns the [`reflect`][ref-12-reflect] loop key database entry|
 |`laserGetReflectDataRatio`(![image][ref-s])|![image][ref-n]|Returns the [`reflect`][ref-12-reflect] ratio database entry|
+|`laserGetRefractAngle`(![image][ref-n],![image][ref-n],![image][ref-n])|![image][ref-n]|Calculates the [`refract`][ref-4-refract] interface border angle between two mediums|
 |`laserGetRefractBeam`(![image][ref-v],![image][ref-v],![image][ref-n],![image][ref-n])|![image][ref-v]|Returns the refracted [`vector`][ref-6-vector] by external [`incident`][ref-7-incident], [`normal`][ref-8-normal] and [`medium`][ref-9-medium] indices|
 |`laserGetRefractDataIndex`(![image][ref-s])|![image][ref-n]|Returns the [`refract`][ref-4-refract] index database entry|
 |`laserGetRefractDataKey`(![image][ref-s])|![image][ref-s]|Returns the [`refract`][ref-4-refract] loop key database entry|

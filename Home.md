@@ -4,7 +4,7 @@ This wiki is designed to familiarize you with this addon elements and how to use
 ![](https://raw.githubusercontent.com/dvdvideo1234/LaserSTool/main/data/laseremitter/tools/pictures/screenshot.jpg)
 
 ### Integrated options
-I cannot use some of these option for specific various reasons and are given here below:
+I cannot use some of these options for specific various reasons that are given here below:
 1. [`env_laser`](https://developer.valvesoftware.com/wiki/Env_laser) Does damage and cannot start in anything solid.
 When starts inside solid will not do damage as requested. This leaves refraction out of the equation.
 2. [`env_beam`](https://developer.valvesoftware.com/wiki/Env_beam) Is limited between two entities point in space.

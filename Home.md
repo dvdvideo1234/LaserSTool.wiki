@@ -21,6 +21,7 @@ The dedicated entities are located in `Entities` tab then select `Laser` from th
 ![entities](https://raw.githubusercontent.com/dvdvideo1234/LaserSTool/main/data/laseremitter/tools/pictures/sents/entities.jpg)
 
 ### Known behavior
+I know this must enter the glass medium then travel across the air gap inside, but I cannot update the exit location accurately because the game does not fill up fraction left solid value of the trace for regular props, so currently this is the close it can get. From performance point of view this implementation is chosen as it requires only one trace to update entity exit or internal reflection point using entity's bounding radius as offset.
 ![tube](https://raw.githubusercontent.com/dvdvideo1234/LaserSTool/main/data/laseremitter/tools/pictures/tube_refraction.jpg)
 
 ### How to install

@@ -1,4 +1,4 @@
-# Customize units models
+# Customize unit models
 ```
 laseremitter_mcrystal > Controls the crystal model
 laseremitter_mreflect > Controls the reflector model

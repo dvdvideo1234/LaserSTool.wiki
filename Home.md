@@ -28,10 +28,10 @@ I know this must enter the glass medium then travel across the air gap inside, b
 Just clone this repository in your addons folder or subscribe to it in the workshop [here](https://steamcommunity.com/sharedfiles/filedetails/?id=2546685571).
 
 [ref-wire]: https://github.com/wiremod
-[ref-entities]: [entities](https://raw.githubusercontent.com/dvdvideo1234/LaserSTool/main/data/laseremitter/tools/pictures/sents/entities.jpg)
 [ref-portal]: https://developer.valvesoftware.com/wiki/Portal
 [ref-portal2]: https://developer.valvesoftware.com/wiki/Portal_2
-[env_portal_laser]: https://developer.valvesoftware.com/wiki/Env_portal_laser
 [env_beam]: https://developer.valvesoftware.com/wiki/Env_beam
 [env_laser]: https://developer.valvesoftware.com/wiki/Env_laser
+[env_portal_laser]: https://developer.valvesoftware.com/wiki/Env_portal_laser
 [ref-screen]: https://raw.githubusercontent.com/dvdvideo1234/LaserSTool/main/data/laseremitter/tools/pictures/screenshot.jpg
+[ref-entities]: https://raw.githubusercontent.com/dvdvideo1234/LaserSTool/main/data/laseremitter/tools/pictures/sents/entities.jpg

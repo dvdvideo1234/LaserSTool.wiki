@@ -90,14 +90,14 @@ Beware of the E2 [performance][ref_perfe2] though. You can create feedback loops
 |`laserGetBeamPower`(![image][ref-n],![image][ref-n])|![image][ref-n]|Returns the calculated power by external width and damage|
 |`laserGetDissolveID`(![image][ref-s])|![image][ref-n]|Converts [`dissolve`][ref-12-dissolve] type entry to the corresponding `ID`|
 |`laserGetReflectBeam`(![image][ref-v],![image][ref-v])|![image][ref-v]|Returns the reflected [`vector`][ref-7-vector] by external [`incident`][ref-8-incident] and [`normal`][ref-9-normal]|
-|`laserGetReflectDataID`(![image][ref-s])|![image][ref-s]|Returns the [`reflect`][ref-4-reflect] loop `ID` database entry when available|
+|`laserGetReflectDataID`(![image][ref-s])|![image][ref-n]|Returns the [`reflect`][ref-4-reflect] loop `ID` database entry when available|
 |`laserGetReflectDataKey`(![image][ref-s])|![image][ref-s]|Returns the [`reflect`][ref-4-reflect] loop key database entry when available|
 |`laserGetReflectDataRatio`(![image][ref-s])|![image][ref-n]|Returns the [`reflect`][ref-4-reflect] ratio database entry|
 |`laserGetRefractAngleDeg`(![image][ref-n],![image][ref-n])|![image][ref-n]|Returns the [`refract`][ref-6-refract] interface border angle between two mediums in degrees|
 |`laserGetRefractAngleRad`(![image][ref-n],![image][ref-n])|![image][ref-n]|Returns the [`refract`][ref-6-refract] interface border angle between two mediums in radians|
 |`laserGetRefractBeam`(![image][ref-v],![image][ref-v],![image][ref-n],![image][ref-n])|![image][ref-v]|Returns the refracted [`vector`][ref-7-vector] by external [`incident`][ref-8-incident], [`normal`][ref-9-normal] and [`medium`][ref-10-medium] indices|
-|`laserGetRefractDataContent`(![image][ref-s])|![image][ref-s]|Returns the [`refract`][ref-6-refract] loop [`surface content enum`][ref-18-surface content enum] database entry when available|
-|`laserGetRefractDataID`(![image][ref-s])|![image][ref-s]|Returns the [`refract`][ref-6-refract] loop `ID` database entry when available|
+|`laserGetRefractDataContent`(![image][ref-s])|![image][ref-n]|Returns the [`refract`][ref-6-refract] loop [`surface content enum`][ref-18-surface content enum] database entry when available|
+|`laserGetRefractDataID`(![image][ref-s])|![image][ref-n]|Returns the [`refract`][ref-6-refract] loop `ID` database entry when available|
 |`laserGetRefractDataIndex`(![image][ref-s])|![image][ref-n]|Returns the [`refract`][ref-6-refract] index database entry|
 |`laserGetRefractDataKey`(![image][ref-s])|![image][ref-s]|Returns the [`refract`][ref-6-refract] loop key database entry when available|
 |`laserGetRefractDataRatio`(![image][ref-s])|![image][ref-n]|Returns the [`refract`][ref-6-refract] ratio database entry|

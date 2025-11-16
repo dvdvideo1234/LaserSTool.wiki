@@ -39,10 +39,10 @@ laseremitter_wdhuecnt   > Hue step when using dispersion and splitting color com
 laseremitter_wdrgbmar   > Hue compare margin for dispersion and splitting color components
 
 ## Library internal variables for limits and realtime tweaks ( independent )
+
 ```
 laseremitter_maxrayast  > Maximum distance to compare the projection to the unit's center
 laseremitter_lndiract   > How long will the direction of output beams be rendered
 laseremitter_drwbmspd   > The speed used to render the beam in the main routine
 laseremitter_effectdt   > Controls the time between effect drawings
-
 ```

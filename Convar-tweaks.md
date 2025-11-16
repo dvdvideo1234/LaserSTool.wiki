@@ -37,6 +37,7 @@ laseremitter_timeasync  > Controls the time delta checked for asynchronous event
 laseremitter_blholesg   > Black hole gravity curving interpolation segment length
 laseremitter_wdhuecnt   > Hue step when using dispersion and splitting color components
 laseremitter_wdrgbmar   > Hue compare margin for dispersion and splitting color components
+```
 
 ## Library internal variables for limits and realtime tweaks ( independent )
 

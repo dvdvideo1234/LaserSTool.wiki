@@ -2,8 +2,8 @@
 
 Basically, you have two convar units prefixes depending on what you need to update:
 ```
-laseremitter_mu > Prefix used to identify ***M***odel ***U***nit control ( change the unit model )
-laseremitter_vu > Prefix used to identify ***V***isual ***U***nit control ( change the unit material )
+laseremitter_mu > Prefix used to identify _M_odel _U_nit control ( change the unit model )
+laseremitter_vu > Prefix used to identify _V_isual _U_nit control ( change the unit material )
 ```
 
 These are the convar suffices. The prefix concatenated to the suffix defines the whole variable name

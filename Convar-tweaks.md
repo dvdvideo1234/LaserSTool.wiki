@@ -1,19 +1,26 @@
-# Customize unit models
+## Customize unit visuals
+
+Basically, you have two convar units prefixes depending on what you need to update:
 ```
-laseremitter_mcrystal > Controls the crystal model
-laseremitter_mreflect > Controls the reflector model
-laseremitter_mrefract > Controls the refractor model
-laseremitter_mspliter > Controls the splitter model
-laseremitter_mdivider > Controls the divider model
-laseremitter_msensor  > Controls the sensor model
-laseremitter_mdimmer  > Controls the dimmer model
-laseremitter_mportal  > Controls the portal model
-laseremitter_msplitrm > Controls the splitter multy model
-laseremitter_mparalel > Controls the paralleller multy model
-laseremitter_mfilter  > Controls the filter model
+laseremitter_mu > Prefix used to identify _M_odel _U_nit control ( change the unit model )
+laseremitter_vu > Prefix used to identify _V_isual _U_nit control ( change the unit material )
 ```
 
-# Customize addon behavior
+These are the convar suffices. The prefix concatenated to the suffix defines the whole variable name
+```
+crystal   > Controls the crystal texture and model
+reflector > Controls the reflector texture and model
+splitter  > Controls the splitter texture and model
+divider   > Controls the divider texture and model
+sensor    > Controls the sensor texture and model
+dimmer    > Controls the dimmer texture and model
+splitterm > Controls the splitter multy texture and model
+portal    > Controls the portal texture and model
+parallel  > Controls the parallel multiple texture and model
+filter    > Controls the filter texture and model
+refractor > Controls the refractor texture and model
+```
+For example, if you need to modify the crystal default model, you must use "laseremitter_mucrystal" ( and `vu` for the texture sepectively ). These convars are automatically created for every unit being configured and registered via `LaserLib.RegisterUnit`
 
 ## Library internal variables for limits and realtime tweaks (server-controlled)
 

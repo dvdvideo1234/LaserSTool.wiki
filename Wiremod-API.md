@@ -5,7 +5,7 @@
 ### What does this extension do?
 
 The [wiremod][ref_wiremod] [Lua][ref_lua] extension [`Laser`][ref_addon] is designed to be used with [`Wire Expression2`][ref_exp2]
-in mind and implements general functions for retrieving various values form a dominant source entity or database entries. 
+in mind and implements general functions for retrieving various values from a dominant source entity or database entries. 
 Beware of the E2 [performance][ref_perfe2] though. You can create feedback loops for controlling source beam parameters.
 
 ### What is the [wiremod][ref_wiremod] [`Laser`][ref_addon] API then?

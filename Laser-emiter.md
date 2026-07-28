@@ -4,11 +4,11 @@ This scripted entity is designed to output a laser beam. Every time a beam hits,
 ![laser](https://raw.githubusercontent.com/dvdvideo1234/LaserSTool/main/data/laseremitter/tools/pictures/sents/emitter.jpg)
 
 ### Turning the entity ON / OFF
-The entity will be turned on whenever the active numpad key is pressed or the wire input is connected and enabled.
+The entity will be turned on whenever the active numpad key is pressed, or the wire input is connected and enabled.
 
 
 ### Calculating output beam
-The output beam behavior and visuals ( texture, sounds, color, flags etc. ) will be taken from the entity internals that are being edited by the user's request. Custom beam origin and direction require the user to update the laser beam source.
+The output beam behavior and visuals ( texture, sounds, color, flags, etc. ) will be taken from the entity internals that are being edited by the user's request. Custom beam origin and direction require the user to update the laser beam source.
 
 ### Wire behavior
-This entity has inputs and outputs, which means that you can either read or write them. When a wire input is connected it will be taken with priority to the numpad input and utilize the wire provided value.
+This entity has inputs and outputs, which means that you can either read or write them. When a wire input is connected, it will be taken with priority to the numpad input and utilize the wire-provided value.

@@ -1,6 +1,6 @@
 ## Customize unit visuals
 
-Basically, you have two convar units prefixes depending on what you need to update:
+Basically, you have two convar unit prefixes depending on what you need to update:
 ```
 laseremitter_mu > Prefix used to identify _M_odel _U_nit control ( change the unit model )
 laseremitter_vu > Prefix used to identify _V_isual _U_nit control ( change the unit material )
@@ -14,13 +14,13 @@ splitter  > Controls the splitter texture and model
 divider   > Controls the divider texture and model
 sensor    > Controls the sensor texture and model
 dimmer    > Controls the dimmer texture and model
-splitterm > Controls the splitter-multy texture and model
+splitterm > Controls the splitter-multi texture and model
 portal    > Controls the portal texture and model
 parallel  > Controls the parallel multiple texture and model
 filter    > Controls the filter texture and model
 refractor > Controls the refractor texture and model
 ```
-For example, if you need to modify the crystal default model, you must use "laseremitter_mucrystal" ( and `vu` for the texture, respectively ). These convars are automatically created for every unit being configured and registered via `LaserLib.RegisterUnit`
+For example, if you need to modify the crystal default model, you must use "laseremitter_mucrystal" ( and `vu` for the texture, respectively ). These convars are automatically created for every unit being configured and registered via `LaserLib.RegisterUnit`.
 
 ## Library internal variables for limits and realtime tweaks (server-controlled)
 
